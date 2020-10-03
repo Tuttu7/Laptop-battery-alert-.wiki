@@ -7,8 +7,8 @@
 
 > For Ubuntu based systems you can install via the following commands : 
 
-*apt install acpi
-*apt install libnotify-bin
+* apt install acpi
+* apt install libnotify-bin
 
 > speaker-test [-options]
 
